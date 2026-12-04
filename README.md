@@ -1,5 +1,15 @@
 # Entrega: la web de Rastro con React
 
+<p align="center">
+  <a href="https://github.com/Manuelklk03/BootCamp-entrega_react_rastro/actions/workflows/ci.yml"><img src="https://github.com/Manuelklk03/BootCamp-entrega_react_rastro/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI" /></a>
+  <img src="https://img.shields.io/badge/Licencia-Sin%20especificar-666666?style=flat-square" alt="Licencia sin especificar" />
+  <img src="https://img.shields.io/badge/React-19-149ECA?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React · 19" />
+  <img src="https://img.shields.io/badge/TypeScript-7-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript · 7" />
+  <img src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite · 8" />
+</p>
+
+Entrega del bootcamp para el frontend de Rastro. El repositorio incluye un proyecto React con Vite y TypeScript. El enunciado se conserva como referencia de los requisitos.
+
 ## Rastro en producción
 
 - [Web en Netlify](https://rastro-manuel.netlify.app)
